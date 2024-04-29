@@ -29,3 +29,4 @@ app을 만들려면 터미널에다 django-admin startapp (앱이름)을 하면�
 
 이제  맨 위에서 두 번쨰 사진대로 project의 urls에서 app의 urls로 보내줘야한다. 이것을 할라면 django의 include를 사용해서 위사진처럼 urlpatterns에 지정해주면된다. 이후 app에서도 똑같이 urls.py를 만들어야한다.
 
+코드를 더 자세히 설명하자면 사용자가 admin이 아닌 다른 주소로 접속을 하면 myapp의 url로 위임하는 것이다.

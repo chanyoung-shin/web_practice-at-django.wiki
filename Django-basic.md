@@ -25,3 +25,7 @@ manage.py는 프로젝트를 진행하는데 있어 여러가지 유틸리티가
 
 app을 만들려면 터미널에다 django-admin startapp (앱이름)을 하면된다.
 
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/c31c4a4a-143c-49aa-9654-93e164e0a68d)
+
+이제  맨 위에서 두 번쨰 사진대로 project의 urls에서 app의 urls로 보내줘야한다. 이것을 할라면 django의 include를 사용해서 위사진처럼 urlpatterns에 지정해주면된다. 이후 app에서도 똑같이 urls.py를 만들어야한다.
+

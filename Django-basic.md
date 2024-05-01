@@ -35,6 +35,6 @@ app을 만들려면 터미널에다 django-admin startapp (앱이름)을 하면�
 
 app의 url부분이다. 만약 사용자가 저런 url에 접근한다면 view의 index함수의 반환값을 사용자에게 보낸다는 의미이다. 참고로 <>는 저기에 어떤것이 와도 그대로 받겠다는 의미이다.
 
-![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/d394d210-cded-4681-901d-83735c135194)
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/af91cf5e-b768-4e43-a4d3-b8c15e83686d)
 
-view의 코드이다 함수가 실행되면 저 단어들을 반환한다.
+view의 코드이다 함수가 실행되면 저 단어들을 반환한다. reda를 보면 id가 있는데 이 id는 urls에서 <>로 받은 id를 의미한다.

@@ -38,3 +38,10 @@ app의 url부분이다. 만약 사용자가 저런 url에 접근한다면 view�
 ![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/af91cf5e-b768-4e43-a4d3-b8c15e83686d)
 
 view의 코드이다 함수가 실행되면 저 단어들을 반환한다. reda를 보면 id가 있는데 이 id는 urls에서 <>로 받은 id를 의미한다.
+
+## web server
+ 웹에서 사용하는 서버 방식은 크게 두 가지가 있는데 하나는 Web Server와 다른하나는 Wep Aplication Server가 있다. Django는 Wep Aplication Server이다. 이 서버의 장점은 Web Server와 다르게 <id>같은 변할 수 있는 url을 입력받아 그에 맞게 변형해주어서 따로 따로 html을 만들 필요가 없다는 것이다. 이것을 이용하여 랜덤한 숫자를 출력해주는 사이트를 만들어 보자
+
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/f9805765-bf8d-4bef-abef-59d36d28cb81)
+
+이렇게 random 모듈을 이용하여 간단히 만들 수 있다.

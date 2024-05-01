@@ -30,3 +30,11 @@ app을 만들려면 터미널에다 django-admin startapp (앱이름)을 하면�
 이제  맨 위에서 두 번쨰 사진대로 project의 urls에서 app의 urls로 보내줘야한다. 이것을 할라면 django의 include를 사용해서 위사진처럼 urlpatterns에 지정해주면된다. 이후 app에서도 똑같이 urls.py를 만들어야한다.
 
 코드를 더 자세히 설명하자면 사용자가 admin이 아닌 다른 주소로 접속을 하면 myapp의 url로 위임하는 것이다.
+
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/65506e51-209f-4740-b02b-968d00dd870b)
+
+app의 url부분이다. 만약 사용자가 저런 url에 접근한다면 view의 index함수의 반환값을 사용자에게 보낸다는 의미이다. 참고로 <>는 저기에 어떤것이 와도 그대로 받겠다는 의미이다.
+
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/d394d210-cded-4681-901d-83735c135194)
+
+view의 코드이다 함수가 실행되면 저 단어들을 반환한다.

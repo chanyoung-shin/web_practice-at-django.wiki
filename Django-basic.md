@@ -70,3 +70,10 @@ hellow ,welcome
 htmlTemplate함수의 코드는 이전 사진과 동일하다. 
 
 이 코드에 대해 설명을 하자면 기본 페이지 에 나타난 두 링크 중 하나를 누르면 id에 맞게 html이 변하는 코드이다. 이러한 과정으로 통해 html 하나를 가지고 html이 여러개 있는 효과를 누릴 수 있다.
+
+## django에서 데이터 입력 받기
+
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/81eecf7e-b56f-477e-af56-b796c45d61aa)
+
+ 사용자가 작성한 글을 입력 받으려면 form 태그를 이용해 위 사진 처럼 작성해야한다. 또한 GET 방식으로 받을지 POST방식으로 받을 지 결정해줘야한다. GET의 경우 사용자의 정보가 url에 표시되기에 POST방식을 많이 쓰는 편이다. 그냥 POST방식으로 받으면 사용자가 입력할 때 장고의 보안 시스템이 오류를 일으킨다 따라서 폼을 입력하는 함수 위에다가 @csrf_exempt를 작성해 주어야한다.(from django.views.decorators.csrf import csrf_exempt을 통해 불러올 수 있다.)
+

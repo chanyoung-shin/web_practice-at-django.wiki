@@ -47,3 +47,22 @@ view의 코드이다 함수가 실행되면 저 단어들을 반환한다. reda�
 ![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/f9805765-bf8d-4bef-abef-59d36d28cb81)
 
 이렇게 random 모듈을 이용하여 간단히 만들 수 있다.
+
+### 응용
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/78edacd1-e8c2-4ae1-9e89-3b63f5299677)
+
+위의 코드는 장고를 이용해 웹페이지를 자동화한 코드이다. return하는 html을 따로 작성하지 않고 장고를 이용하여 자동화 시켰다.
+
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/2d3c7198-0d67-474a-86ba-509a55b4bc4d)
+
+따로 html함수를 만들어 활용하는 것도 가능하다.
+
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/248d92e9-5cc3-49d7-af22-816bad008d12)
+ 
+   <h2>hellow</h2>
+    Welcome
+
+이 부분을 index함수에서 만든 후 html 함수로 전달하였다. 최종적으로 이런 화면이 나타난다.
+
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/515e8e69-4e4f-48c7-af30-e7ba593ec37f)
+

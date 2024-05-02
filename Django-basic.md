@@ -58,11 +58,15 @@ view의 코드이다 함수가 실행되면 저 단어들을 반환한다. reda�
 따로 html함수를 만들어 활용하는 것도 가능하다.
 
 ![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/248d92e9-5cc3-49d7-af22-816bad008d12)
- 
-   <h2>hellow</h2>
-    Welcome
+
+hellow ,welcome
 
 이 부분을 index함수에서 만든 후 html 함수로 전달하였다. 최종적으로 이런 화면이 나타난다.
 
 ![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/515e8e69-4e4f-48c7-af30-e7ba593ec37f)
 
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/7a2424c4-bef1-40ba-aa88-6035f07ca47b)
+
+htmlTemplate함수의 코드는 이전 사진과 동일하다. 
+
+이 코드에 대해 설명을 하자면 기본 페이지 에 나타난 두 링크 중 하나를 누르면 id에 맞게 html이 변하는 코드이다. 이러한 과정으로 통해 html 하나를 가지고 html이 여러개 있는 효과를 누릴 수 있다.

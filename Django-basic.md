@@ -75,5 +75,12 @@ htmlTemplate함수의 코드는 이전 사진과 동일하다.
 
 ![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/81eecf7e-b56f-477e-af56-b796c45d61aa)
 
- 사용자가 작성한 글을 입력 받으려면 form 태그를 이용해 위 사진 처럼 작성해야한다. 또한 GET 방식으로 받을지 POST방식으로 받을 지 결정해줘야한다. GET의 경우 사용자의 정보가 url에 표시되기에 POST방식을 많이 쓰는 편이다. 그냥 POST방식으로 받으면 사용자가 입력할 때 장고의 보안 시스템이 오류를 일으킨다 따라서 폼을 입력하는 함수 위에다가 @csrf_exempt를 작성해 주어야한다.(from django.views.decorators.csrf import csrf_exempt을 통해 불러올 수 있다.)
+ 사용자가 작성한 글을 입력 받으려면 form 태그를 이용해 위 사진 처럼 작성해야한다. 또한 GET 방식으로 받을지 POST방식으로 받을 지 결정해줘야한다. GET의 경우 사용자가 입력한 정보가 url에 표시되기에 사용잟부터 무언가를 입력받을 때는 POST방식을 많이 쓰는 편이다. 그냥 POST방식으로 받으면 사용자가 입력할 때 장고의 보안 시스템이 오류를 일으킨다 따라서 폼을 입력하는 함수 위에다가 @csrf_exempt를 작성해 주어야한다.(from django.views.decorators.csrf import csrf_exempt을 통해 불러올 수 있다.)
 
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/44d80a4d-ad25-4bab-a41e-3b6d8fdb3997)
+
+ 이 코드는 사용자로부터 받은 값을 활용한 것이다. form으로 받은 데이터들은 다 request에 있다. form은 POST방식으로 받았으니 request.POST로 받은 값에 접근할 수 있다. 위의 코드를 요약하자면 사용자로부터 title과 body에 대한 정보를 받고 기존 topics에 추가한 것이다.
+
+![image](https://github.com/chanyoung-shin/web_practice-at-django/assets/165111440/ce3f2d7e-21bb-401a-8da1-ec17823f6c54)
+
+위의 코드는 redirct을 이용해 사용자로부터 입력받은 정보가 있는 페이지로 이동하는 코드이다.
